@@ -1,0 +1,100 @@
+0 verbose cli C:\Program Files\nodejs\node.exe C:\Program Files\nodejs\node_modules\npm\bin\npm-cli.js
+1 info using npm@11.16.0
+2 info using node@v26.4.0
+3 silly config load:file:C:\Program Files\nodejs\node_modules\npm\npmrc
+4 silly config load:file:D:\Testing2026\JaiRepoGitTest2026\practiuc_demo\.npmrc
+5 silly config load:file:C:\Users\shrik\.npmrc
+6 silly config load:file:C:\Users\shrik\AppData\Roaming\npm\etc\npmrc
+7 verbose title npm install
+8 verbose argv "install" "--cache" ".npm-cache"
+9 verbose logfile logs-max:10 dir:D:\Testing2026\JaiRepoGitTest2026\practiuc_demo\.npm-cache\_logs\2026-12-27T06_57_26_267Z-
+10 verbose logfile D:\Testing2026\JaiRepoGitTest2026\practiuc_demo\.npm-cache\_logs\2026-12-27T06_57_26_267Z-debug-0.log
+11 silly logfile done cleaning log files
+12 silly packumentCache heap:4395630592 maxSize:1098907648 maxEntrySize:549453824
+13 silly idealTree buildDeps
+14 silly reify moves {}
+15 silly audit bulk request {
+15 silly audit   '@playwright/test': [ '1.66.1' ],
+15 silly audit   '@types/node': [ '26.6.12' ],
+15 silly audit   playwright: [ '1.66.1' ],
+15 silly audit   'playwright-core': [ '1.66.1' ],
+15 silly audit   'undici-types': [ '8.9.0' ]
+15 silly audit }
+16 http cache undici-types@https://registry.npmjs.org/undici-types/-/undici-types-8.9.0.tgz 0ms (cache hit)
+17 http cache playwright-core@https://registry.npmjs.org/playwright-core/-/playwright-core-1.66.1.tgz 0ms (cache hit)
+18 http cache playwright@https://registry.npmjs.org/playwright/-/playwright-1.66.1.tgz 0ms (cache hit)
+19 http cache @playwright/test@https://registry.npmjs.org/@playwright/test/-/test-1.66.1.tgz 0ms (cache hit)
+20 silly tarball no local data for undici-types@https://registry.npmjs.org/undici-types/-/undici-types-8.9.0.tgz. Extracting by manifest.
+21 silly tarball no local data for playwright-core@https://registry.npmjs.org/playwright-core/-/playwright-core-1.66.1.tgz. Extracting by manifest.
+22 http cache @types/node@https://registry.npmjs.org/@types/node/-/node-26.6.12.tgz 0ms (cache hit)
+23 silly tarball no local data for playwright@https://registry.npmjs.org/playwright/-/playwright-1.66.1.tgz. Extracting by manifest.
+24 silly tarball no local data for @playwright/test@https://registry.npmjs.org/@playwright/test/-/test-1.66.1.tgz. Extracting by manifest.
+25 silly tarball no local data for @types/node@https://registry.npmjs.org/@types/node/-/node-26.6.12.tgz. Extracting by manifest.
+26 verbose audit error FetchError: request to https://registry.npmjs.org/-/npm/v1/security/advisories/bulk failed, reason: 
+26 verbose audit error     at ClientRequest.<anonymous> (C:\Program Files\nodejs\node_modules\npm\node_modules\minipass-fetch\lib\index.js:130:14)
+26 verbose audit error     at ClientRequest.emit (node:events:509:20)
+26 verbose audit error     at emitErrorEvent (node:_http_client:111:11)
+26 verbose audit error     at _destroy (node:_http_client:1006:9)
+26 verbose audit error     at onSocketNT (node:_http_client:1027:5)
+26 verbose audit error     at process.processTicksAndRejections (node:internal/process/task_queues:91:21) {
+26 verbose audit error   code: 'EACCES',
+26 verbose audit error   errno: 'EACCES',
+26 verbose audit error   type: 'system'
+26 verbose audit error }
+27 silly audit error undefined
+28 silly audit report null
+29 http fetch GET https://registry.npmjs.org/undici-types/-/undici-types-8.9.0.tgz attempt 1 failed with EACCES
+30 http fetch GET https://registry.npmjs.org/playwright/-/playwright-1.66.1.tgz attempt 1 failed with EACCES
+31 http fetch GET https://registry.npmjs.org/playwright-core/-/playwright-core-1.66.1.tgz attempt 1 failed with EACCES
+32 http fetch GET https://registry.npmjs.org/@playwright/test/-/test-1.66.1.tgz attempt 1 failed with EACCES
+33 http fetch GET https://registry.npmjs.org/@types/node/-/node-26.6.12.tgz attempt 1 failed with EACCES
+34 http fetch GET https://registry.npmjs.org/undici-types/-/undici-types-8.9.0.tgz attempt 2 failed with EACCES
+35 http fetch GET https://registry.npmjs.org/playwright/-/playwright-1.66.1.tgz attempt 2 failed with EACCES
+36 http fetch GET https://registry.npmjs.org/playwright-core/-/playwright-core-1.66.1.tgz attempt 2 failed with EACCES
+37 http fetch GET https://registry.npmjs.org/@playwright/test/-/test-1.66.1.tgz attempt 2 failed with EACCES
+38 http fetch GET https://registry.npmjs.org/@types/node/-/node-26.6.12.tgz attempt 2 failed with EACCES
+39 http fetch GET https://registry.npmjs.org/undici-types/-/undici-types-8.9.0.tgz attempt 3 failed with EACCES
+40 http fetch GET https://registry.npmjs.org/playwright/-/playwright-1.66.1.tgz attempt 3 failed with EACCES
+41 http fetch GET https://registry.npmjs.org/playwright-core/-/playwright-core-1.66.1.tgz attempt 3 failed with EACCES
+42 http fetch GET https://registry.npmjs.org/@playwright/test/-/test-1.66.1.tgz attempt 3 failed with EACCES
+43 http fetch GET https://registry.npmjs.org/@types/node/-/node-26.6.12.tgz attempt 3 failed with EACCES
+44 verbose type system
+45 verbose stack FetchError: request to https://registry.npmjs.org/undici-types/-/undici-types-8.9.0.tgz failed, reason: 
+45 verbose stack     at ClientRequest.<anonymous> (C:\Program Files\nodejs\node_modules\npm\node_modules\minipass-fetch\lib\index.js:130:14)
+45 verbose stack     at ClientRequest.emit (node:events:509:20)
+45 verbose stack     at emitErrorEvent (node:_http_client:111:11)
+45 verbose stack     at _destroy (node:_http_client:1006:9)
+45 verbose stack     at onSocketNT (node:_http_client:1027:5)
+45 verbose stack     at process.processTicksAndRejections (node:internal/process/task_queues:91:21)
+46 error code EACCES
+47 error errno EACCES
+48 error FetchError: request to https://registry.npmjs.org/undici-types/-/undici-types-8.9.0.tgz failed, reason: 
+48 error     at ClientRequest.<anonymous> (C:\Program Files\nodejs\node_modules\npm\node_modules\minipass-fetch\lib\index.js:130:14)
+48 error     at ClientRequest.emit (node:events:509:20)
+48 error     at emitErrorEvent (node:_http_client:111:11)
+48 error     at _destroy (node:_http_client:1006:9)
+48 error     at onSocketNT (node:_http_client:1027:5)
+48 error     at process.processTicksAndRejections (node:internal/process/task_queues:91:21) {
+48 error   code: 'EACCES',
+48 error   errno: 'EACCES',
+48 error   type: 'system'
+48 error }
+49 error
+49 error The operation was rejected by your operating system.
+49 error It's possible that the file was already in use (by a text editor or antivirus), or that you lack permissions to access it.
+49 error
+49 error If you believe this might be a permissions issue, please double-check the permissions of the file and its containing directories, or try running the command again as root/Administrator.
+50 silly unfinished npm timer reify 1798354646921
+51 silly unfinished npm timer reify:unpack 1798354646936
+52 silly unfinished npm timer reifyNode:node_modules/undici-types 1798354646936
+53 silly unfinished npm timer reifyNode:node_modules/playwright-core 1798354646936
+54 silly unfinished npm timer reifyNode:node_modules/playwright 1798354646936
+55 silly unfinished npm timer reifyNode:node_modules/@types/node 1798354646936
+56 silly unfinished npm timer reifyNode:node_modules/@playwright/test 1798354646936
+57 verbose cwd D:\Testing2026\JaiRepoGitTest2026\practiuc_demo
+58 verbose os Windows_NT 10.0.26300
+59 verbose node v26.4.0
+60 verbose npm  v11.16.0
+61 verbose exit 1
+62 verbose code 1
+63 error A complete log of this run can be found in: D:\Testing2026\JaiRepoGitTest2026\practiuc_demo\.npm-cache\_logs\2026-12-27T06_57_26_267Z-debug-0.log
